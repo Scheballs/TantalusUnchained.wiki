@@ -1,23 +1,24 @@
-Structures: 
+Structures / Blocks
 
-Extractor Head 
+Resource Harvester
 
-Extractors 
+Transmission Line
 
-Transport Line 
+Storage Container
 
-Basic Factory 
+Command and Control Center
 
-Advanced Factory 
+Microwave Solar Power Plant
 
-High Tech Factory 
+AI Compute Node
 
-Storage Container 
+Resource Processing Factory
 
-Space Elevator 
+Processing Refinement Factory
 
-Command Center 
+Refinment Specialization Factory
 
+Advanced Component Factory
 
 Tools: 
 

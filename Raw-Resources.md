@@ -5,10 +5,10 @@
 |Plant Fibers        |Overworld      |Industrial Fibers |
 |Microbes            |Overworld      |Bacteria          |
 |Phytoplankton       |Overworld      |Biomass           |
-|Complex Lifeforms   |Overworld      |Proteins          |
+|Complex Organisms   |Overworld      |Proteins          |
 ||||
 |Native Metals       |Nether         |Reactive Metals   |
-|High Density Metals |Nether         |Toxic Metals      |
+|Dense Metals        |Nether         |Toxic Metals      |
 |Crystalline Solids  |Nether         |Chiral Structures |
 |Liquid Hot Magma    |Nether         |Silicon           |
 |Rare Metals         |Nether         |Precious Metals   |

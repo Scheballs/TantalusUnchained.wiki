@@ -1,15 +1,15 @@
 |Raw Resources       |Abundant Dim   |Processed Resource|
 |--------------------|:--------------|:-----------------|
-|Hard Water          |Overworld      |Water             |
+|![Hard Water](https://i.imgur.com/v05x2ez.png) Hard Water          |Overworld      |Water             |
 |Organic Molecules   |Overworld      |Biofuels          |
 |Plant Fibers        |Overworld      |Industrial Fibers |
 |Microbes            |Overworld      |Bacteria          |
-|Phytoplankton       |Overworld      |Biomass           |
+|![Phytoplankton](https://i.imgur.com/XOHVyyo.png) Phytoplankton       |Overworld      |Biomass           |
 |Complex Organisms   |Overworld      |Proteins          |
 ||||
-|Native Metals       |Nether         |Reactive Metals   |
-|Dense Metals        |Nether         |Toxic Metals      |
-|Crystalline Solids  |Nether         |Chiral Structures |
+|![Common Metals](https://i.imgur.com/ck56hnQ.png) Common Metals       |Nether         |Reactive Metals   |
+|![High Density Metals](https://i.imgur.com/ar1rRFJ.png) High Density Metals        |Nether         |Toxic Metals      |
+|![Crystalline Solids](https://i.imgur.com/1MwSQLR.png) Crystalline Solids  |Nether         |Chiral Structures |
 |Liquid Hot Magma    |Nether         |Silicon           |
 |Rare Metals         |Nether         |Precious Metals   |
 ||||

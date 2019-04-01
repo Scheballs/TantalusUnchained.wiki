@@ -1,11 +1,11 @@
 |Raw Resources       |Abundant Dim   |Processed Resource|
 |--------------------|:--------------|:-----------------|
 |![Hard Water](https://i.imgur.com/v05x2ez.png) Hard Water          |Overworld      |Water             |
-|Organic Molecules   |Overworld      |Biofuels          |
-|Plant Fibers        |Overworld      |Industrial Fibers |
-|Microbes            |Overworld      |Bacteria          |
+|![Organic Compounds](https://image.eveonline.com/Type/2288_32.png)Organic Compounds |Overworld      |Biofuels          |
+|![Plant Fibres](https://image.eveonline.com/Type/2305_32.png)Plant Fibers        |Overworld      |Cellulose Fibres |
+|![Microbes](https://image.eveonline.com/Type/2073_32.png)Microbes            |Overworld      |Bacteria          |
 |![Phytoplankton](https://i.imgur.com/XOHVyyo.png) Phytoplankton       |Overworld      |Biomass           |
-|Complex Organisms   |Overworld      |Proteins          |
+|![Complex Lifeforms](https://image.eveonline.com/Type/2287_32.png)Complex Organisms   |Overworld      |Proteins          |
 ||||
 |![Common Metals](https://i.imgur.com/ck56hnQ.png) Common Metals       |Nether         |Reactive Metals   |
 |![High Density Metals](https://i.imgur.com/ar1rRFJ.png) High Density Metals        |Nether         |Toxic Metals      |

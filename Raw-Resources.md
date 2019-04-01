@@ -10,10 +10,10 @@
 |![Common Metals](https://i.imgur.com/ck56hnQ.png) Common Metals       |Nether         |Reactive Metals   |
 |![High Density Metals](https://i.imgur.com/ar1rRFJ.png) High Density Metals        |Nether         |Toxic Metals      |
 |![Crystalline Solids](https://i.imgur.com/1MwSQLR.png) Crystalline Solids  |Nether         |Chiral Structures |
-|Liquid Hot Magma    |Nether         |Silicon           |
-|Rare Metals         |Nether         |Precious Metals   |
+|![Liquid Hot Magma](https://i.imgur.com/BeRJreU.png) Liquid Hot Magma    |Nether         |Silicon           |
+|![Rare Metals](https://i.imgur.com/FrbH1nN.png) Rare Metals         |Nether         |Precious Metals   |
 ||||
-|Inert Gas           |The End        |Oxygen            |
-|Ionized Gas         |The End        |Electrolytes      |
-|Liquid Hot Plasma   |The End        |Plasmoids         |
-|Unstable Gas        |The End        |Oxidizing Compound|
+|![Inert Gas](https://i.imgur.com/r23qpGX.png) Inert Gas           |The End        |Oxygen            |
+|![Ionized Gas](https://i.imgur.com/mcQfp1d.png)Ionized Gas         |The End        |Electrolytes      |
+|![Liquid Hot Plasma](https://i.imgur.com/cNfqD8f.png)Liquid Hot Plasma   |The End        |Plasmoids         |
+|![Unstable Gas](https://i.imgur.com/ZF6YniZ.png)Unstable Gas        |The End        |Oxidizing Compound|

@@ -1,4 +1,4 @@
-# Welcome to the Tantalus Unchained wiki!
+# Welcome to the Tantalus Unchained Wiki
 This is where I will attempt to document the story, assets and mechanics used in Tantalus Unchained.
 
 ## Story & Early Game
@@ -8,7 +8,9 @@ Backstory: Whilst exploring the overworld you come across some mysterious artifa
 
 ## Tools and Items
 * Technology Artifact
+* Tantalus Unchained Guide Book
 * Omnitool
+* Omnibus Dongle
 * ... more to come
 
 ## Resources unique to Tantalus Unchained
@@ -24,7 +26,6 @@ Backstory: Whilst exploring the overworld you come across some mysterious artifa
 * Processing Refinement Factory
 * Refinement Specialization Factory
 * Advanced Component Factory
-* Omnibus Dongle
 * Storage Container
 * Command and Control Center
 * Microwave Solar Power Plant

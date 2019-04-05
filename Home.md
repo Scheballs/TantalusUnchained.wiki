@@ -4,10 +4,11 @@ This is where I will attempt to document the story, assets and mechanics used in
 ## Backstory
 While exploring the overworld you come across some mysterious artifacts which appear to have decayed over the years. Each artifact holds similar markings. Making the connection, you begin to collect these artifacts and when you piece them together, they combine in a spark of light. This artifact mysteriously powers up drawing power from the sky. The tablet emits a slight glow in your hand. You can begin to make out building plans for what appears to be some sort of planetary scale resource harvester. There are schematics for extracting resources from the various worlds. The tablet also describes how to combine them into more complex materials. 
 
-#### Who made this? What are they making? 
-Only one way to find out. Start building…​
+## Plot
+Who made this? What are they making? Only one way to find out. Start building…​
+Tantalus Unchained brings a world full of resources and manufacturing never encountered before in Minecraft finally within reach, get it? Just google [Tantalus](https://www.google.com/search?q=Tantalus&safe=active). 
 
-Tantalus Unchained brings a world full of resources never encountered before in Minecraft finally within reach. You are a lowly being who has uncovered clues left behind from what you can only describe as great race of deep space inhabitants who battle over contested planetary resources in order to feed their insatiable demand for materials and infrastructure to build massive space fairing structures.
+You are a lowly being who has uncovered clues left behind from what you can only describe as great race of deep space inhabitants who battle over contested planetary resources in order to feed their insatiable demand for materials and infrastructure to build massive space fairing stuff and things. Basically this mod is made to appease your inner [Industrial Engineer](https://www.google.com/search?safe=active&q=Industrial+engineering)!
 
 ## Tools and Crafting Items
 * Technology Artifact

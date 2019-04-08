@@ -1,5 +1,5 @@
 # Welcome to the Tantalus Unchained Wiki
-This is where I will attempt to document the story, assets and mechanics used in Tantalus Unchained. --[Scheballs](https://i.imgur.com/kF1qQEO.jpg)
+This is where I will attempt to document the story, assets and mechanics used in Tantalus Unchained. --[Scheballs](https://i.imgur.com/3VrvClh.jpg)
 
 ## Backstory
 While exploring the overworld you come across some mysterious artifacts which appear to have decayed over the years. Each artifact holds similar markings. Making the connection, you begin to collect these artifacts and when you piece them together, they combine in a spark of light. This artifact mysteriously powers up drawing power from the sky. The tablet emits a slight glow in your hand. You can begin to make out building plans for what appears to be some sort of planetary scale resource harvester. There are schematics for extracting resources from the various worlds. The tablet also describes how to combine them into more complex materials. 
@@ -17,13 +17,6 @@ You are a lowly being who has uncovered clues left behind from what you can only
 * Omnibus Dongle
 * ... more to come
 
-## Resources unique to Tantalus Unchained
-* [Raw Resources](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#raw-resources-tier-0)
-* [Processed Resources](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#processed-resources-tier-1)
-* [Refined Materials](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#refined-materials-tier-2)
-* [Specialized Materials](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#specialized-materials-tier-3)
-* [Advanced Components](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#advanced-components-tier-4)
-
 ## Structures
 * Resource Harvester
 * Resource Processing Factory
@@ -34,6 +27,13 @@ You are a lowly being who has uncovered clues left behind from what you can only
 * Command and Control Center
 * Microwave Solar Power Plant
 * AI Compute Node
+
+## Resources unique to Tantalus Unchained
+* [Raw Resources](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#raw-resources-tier-0)
+* [Processed Resources](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#processed-resources-tier-1)
+* [Refined Materials](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#refined-materials-tier-2)
+* [Specialized Materials](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#specialized-materials-tier-3)
+* [Advanced Components](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#advanced-components-tier-4)
 
 ## Upgrades
 * Mk 1 Standard
